@@ -2,7 +2,7 @@
 
 Site portfolio d'une photographe, que j'ai optimisé pour le référencement, la performance et l'accessibilité. Projet de la formation OpenClassrooms.
 
-**[Voir le site en ligne](https://wesley971.github.io/P-9-Nina/)**
+**[Voir le site en ligne](https://wesley971.github.io/Nina-Carducci/)**
 
 ![Accueil du site de Nina Carducci](docs/screenshots/accueil.jpg)
 
